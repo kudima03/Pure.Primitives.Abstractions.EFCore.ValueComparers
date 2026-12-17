@@ -5,7 +5,7 @@ EF Core `ValueComparer` implementations for **Pure.Primitives** types — correc
 [![.NET build & test](https://github.com/kudima03/Pure.Primitives.Abstractions.EFCore.ValueComparers/actions/workflows/build-and-test.yml/badge.svg?branch=main)](https://github.com/kudima03/Pure.Primitives.Abstractions.EFCore.ValueComparers/actions/workflows/build-and-test.yml)
 [![Build and Deploy](https://github.com/kudima03/Pure.Primitives.Abstractions.EFCore.ValueComparers/actions/workflows/publish-nuget.yml/badge.svg?branch=main)](https://github.com/kudima03/Pure.Primitives.Abstractions.EFCore.ValueComparers/actions/workflows/publish-nuget.yml)
 [![NuGet](https://img.shields.io/nuget/v/Pure.Primitives.Abstractions.EFCore.ValueComparers)](https://www.nuget.org/packages/Pure.Primitives.Abstractions.EFCore.ValueComparers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Overview
 
